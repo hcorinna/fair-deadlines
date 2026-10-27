@@ -1,9 +1,24 @@
 ---
+- title: CHI
+  year: 2028
+  id: chi2028
+  name: ACM CHI Conference on Human Factors in Computing Systems
+  link: https://chi2028.acm.org/
+  deadline: '2027-09-10 23:59:00'
+  timezone: UTC-12
+  start: '2028-05-08 00:00:00'
+  date: May 8 - May 12, 2028
+  place: Cape Town, South Africa
+  flag: 1F1FF-1F1E6
+  cat: conference
+  sub: [HCI, AIE, CSS]
+  note: '<b>NOTE</b>: Deadline to be confirmed (placeholder based on last year''s schedule).'
+
 - title: SEASON
   year: 2027
   id: season2027
   name: Annual Conference of the Search Engines and Society Network
-  link: https://searchenginesandsociety.net/
+  link: https://searchenginesandsociety.net/season-2027/
   deadline: '2027-04-30 23:59:00'
   timezone: UTC-12
   start: '2027-09-15 00:00:00'
@@ -12,7 +27,7 @@
   flag: 1F1F8-1F1EA
   cat: conference
   sub: [IR, CSS]
-  note: '<b>NOTE</b>: Deadline to be confirmed (placeholder based on last year''s schedule). Abstract-based submissions (presentations, interactive sessions, and posters).'
+  note: '<b>NOTE</b>: Abstract-based submissions (presentations, interactive sessions, and posters).'
 
 - title: SEASON
   year: 2026
@@ -81,7 +96,7 @@
   id: acl2027
   name: 65th Annual Meeting of the Association for Computational Linguistics
   link: https://2027.aclweb.org/
-  deadline: '2027-01-05 23:59:00'
+  deadline: '2027-01-04 23:59:00'
   timezone: UTC-12
   start: '2027-08-17 00:00:00'
   date: August 17 - August 22, 2027
@@ -89,7 +104,7 @@
   flag: 1F1EF-1F1F5
   cat: conference
   sub: NLP
-  note: '<b>NOTE</b>: Deadline to be confirmed. Submission is via the ACL Rolling Review January 2027 cycle, whose exact deadline has not been published yet; the date shown is a placeholder based on last year''s January cycle.'
+  note: '<b>NOTE</b>: Submission via ACL Rolling Review (ARR submission deadline shown); the commitment deadline is TBA.'
 
 - title: KDD
   year: 2027
@@ -113,8 +128,8 @@
   link: https://ecmlpkdd.org/2027/
   deadline: '2027-03-15 23:59:00'
   timezone: UTC-12
-  start: '2027-09-20 00:00:00'
-  date: September 20 - September 24, 2027
+  start: '2027-08-30 00:00:00'
+  date: August 30 - September 3, 2027
   place: Eindhoven, The Netherlands
   flag: 1F1F3-1F1F1
   cat: conference
@@ -320,8 +335,8 @@
   year: 2027
   id: dh2027
   name: ADHO Digital Humanities Conference 2027
-  link: https://dh2027.adho.org/
-  deadline: '2026-12-08 23:59:00'
+  link: https://dh2027.adho.org/cfp/
+  deadline: '2026-11-20 23:59:00'
   timezone: UTC-12
   start: '2027-06-28 00:00:00'
   date: June 28 - July 3, 2027
@@ -329,7 +344,6 @@
   flag: 1F1EE-1F1EA
   cat: conference
   sub: DH
-  note: '<b>NOTE</b>: Deadline to be confirmed. The CfP has not been published yet; the date shown is based on last year''s schedule.'
 
 - title: FAccT
   year: 2027
