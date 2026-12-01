@@ -198,16 +198,15 @@
   year: 2027
   id: ecaf2027
   name: 6th European Conference on Algorithmic Fairness (formerly EWAF)
-  link: https://ecafconference.org/
-  deadline: '2027-04-15 23:59:00'
+  link: https://2027.ecafconference.org/
+  deadline: '2027-03-25 23:59:00'
   timezone: UTC-12
   start: '2027-08-25 00:00:00'
-  date: August 25 - August 27, 2027 (TBC)
+  date: August 25 - August 27, 2027
   place: Vilnius, Lithuania
   flag: 1F1F1-1F1F9
   cat: conference
   sub: AIE
-  note: '<b>NOTE</b>: Deadline and dates to be confirmed. Vilnius has been announced as host, but the CfP is not out yet; the deadline shown is a placeholder based on last year''s schedule.'
 
 - title: RecSys
   year: 2027
@@ -307,7 +306,8 @@
   id: cui2027
   name: 9th ACM Conference on Conversational User Interfaces
   link: https://cui.acm.org/2027/
-  deadline: '2027-02-01 23:59:00'
+  deadline: '2027-03-04 23:59:00'
+  abstract_deadline: '2027-02-25 23:59:00'
   timezone: UTC-12
   start: '2027-07-26 00:00:00'
   date: July 26 - July 28, 2027
@@ -315,7 +315,7 @@
   flag: 1F1EC-1F1E7
   cat: conference
   sub: [HCI, NLP]
-  note: '<b>NOTE</b>: Deadline to be confirmed. Submission dates have not been announced yet; all deadlines will be 23:59 AoE.'
+  note: '<b>NOTE</b>: Mandatory abstract deadline on February 25, 2027.'
 
 - title: CSCW
   year: 2027
