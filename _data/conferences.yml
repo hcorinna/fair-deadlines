@@ -1,4 +1,19 @@
 ---
+- title: DH
+  year: 2028
+  id: dh2028
+  name: ADHO Digital Humanities Conference 2028
+  link: https://adho.org/?p=5485
+  deadline: '2027-11-20 23:59:00'
+  timezone: UTC-12
+  start: '2028-07-04 00:00:00'
+  date: July 4 - July 7, 2028
+  place: Cape Town, South Africa
+  flag: 1F1FF-1F1E6
+  cat: conference
+  sub: DH
+  note: '<b>NOTE</b>: Deadline to be confirmed (placeholder based on last year''s schedule).'
+
 - title: CHI
   year: 2028
   id: chi2028
@@ -111,7 +126,8 @@
   id: kdd2027
   name: 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining
   link: https://kdd2027.kdd.org/
-  deadline: '2027-02-08 23:59:00'
+  deadline: '2027-01-25 23:59:00'
+  abstract_deadline: '2027-01-18 23:59:00'
   timezone: UTC-12
   start: '2027-08-01 00:00:00'
   date: August 1 - August 5, 2027
@@ -119,7 +135,7 @@
   flag: 1F1FA-1F1F8
   cat: conference
   sub: DM
-  note: '<b>NOTE</b>: There are two submission cycles. The August 2026 cycle has passed (papers were due July 26, 2026); the February 2027 cycle is confirmed but its exact dates are TBD — the deadline shown is a placeholder based on last year''s February cycle.'
+  note: '<b>NOTE</b>: There are two submission cycles. The August 2026 cycle has passed (papers were due July 26, 2026); the second cycle has a mandatory abstract deadline on January 18, 2027 and a paper deadline on January 25, 2027.'
 
 - title: ECML-PKDD
   year: 2027
@@ -198,23 +214,23 @@
   year: 2027
   id: ecaf2027
   name: 6th European Conference on Algorithmic Fairness (formerly EWAF)
-  link: https://ecafconference.org/
-  deadline: '2027-04-15 23:59:00'
+  link: https://2027.ecafconference.org/
+  deadline: '2027-03-25 23:59:00'
   timezone: UTC-12
   start: '2027-08-25 00:00:00'
-  date: August 25 - August 27, 2027 (TBC)
+  date: August 25 - August 27, 2027
   place: Vilnius, Lithuania
   flag: 1F1F1-1F1F9
   cat: conference
   sub: AIE
-  note: '<b>NOTE</b>: Deadline and dates to be confirmed. Vilnius has been announced as host, but the CfP is not out yet; the deadline shown is a placeholder based on last year''s schedule.'
 
 - title: RecSys
   year: 2027
   id: recsys2027
   name: 21st ACM Conference on Recommender Systems
   link: https://recsys.acm.org/recsys27/
-  deadline: '2027-04-20 23:59:00'
+  deadline: '2027-04-08 23:59:00'
+  abstract_deadline: '2027-04-01 23:59:00'
   timezone: UTC-12
   start: '2027-08-23 00:00:00'
   date: August 23 - August 27, 2027
@@ -222,7 +238,7 @@
   flag: 1F1FA-1F1F8
   cat: conference
   sub: IR
-  note: '<b>NOTE</b>: Deadline to be confirmed (placeholder based on the usual mid-April abstract deadline).'
+  note: '<b>NOTE</b>: Mandatory abstract deadline on April 1, 2027.'
 
 - title: WINE
   year: 2026
@@ -252,7 +268,7 @@
   flag: 1F1FA-1F1F8
   cat: conference
   sub: ML
-  note: '<b>NOTE</b>: Mandatory abstract deadline on September 18, 2026. City to be confirmed (ICLR only states California, USA; the homepage shows the Moscone Center, San Francisco).'
+  note: '<b>NOTE</b>: Mandatory abstract deadline on September 18, 2026.'
 
 - title: AISTATS
   year: 2027
@@ -307,7 +323,8 @@
   id: cui2027
   name: 9th ACM Conference on Conversational User Interfaces
   link: https://cui.acm.org/2027/
-  deadline: '2027-02-01 23:59:00'
+  deadline: '2027-03-04 23:59:00'
+  abstract_deadline: '2027-02-25 23:59:00'
   timezone: UTC-12
   start: '2027-07-26 00:00:00'
   date: July 26 - July 28, 2027
@@ -315,7 +332,7 @@
   flag: 1F1EC-1F1E7
   cat: conference
   sub: [HCI, NLP]
-  note: '<b>NOTE</b>: Deadline to be confirmed. Submission dates have not been announced yet; all deadlines will be 23:59 AoE.'
+  note: '<b>NOTE</b>: Mandatory abstract deadline on February 25, 2027.'
 
 - title: CSCW
   year: 2027
@@ -324,9 +341,10 @@
   link: https://cscw.acm.org/rolling.html
   deadline: '2027-08-26 23:59:00'
   timezone: UTC-12
-  start: '2027-10-01 00:00:00'
-  date: October 2027 (TBD)
-  place: TBD
+  start: '2027-10-16 00:00:00'
+  date: October 16 - October 20, 2027
+  place: Philadelphia, Pennsylvania, USA
+  flag: 1F1FA-1F1F8
   cat: conference
   sub: [HCI, CSS]
   note: '<b>NOTE</b>: CSCW has moved to a rolling submission model. There is no actual submission deadline; papers can be submitted at any time and are presented at the next CSCW after acceptance. The deadline shown here is a placeholder.'
